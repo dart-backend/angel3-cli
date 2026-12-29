@@ -7,8 +7,8 @@ Context for AI coding assistants working in this repository. Read this before ma
 `angel3_cli`, the command line tool for the [Angel3 framework](https://angel3-framework.web.app), installed with `dart pub global activate angel3_cli` and run as `angel3`. It scaffolds new projects from the [boilerplates](https://github.com/dart-backend/boilerplates) templates, generates code (models, controllers, services, plugins, tests, migrations), generates JWT secrets, and writes nginx/systemd deployment files.
 
 - Repo: https://github.com/dart-backend/angel3-cli (contributors work from forks, e.g. `dukefirehawk/angel3-cli`)
-- Package: `angel3_cli` 10.0.0, executable `angel3`
-- Dart SDK: `>=3.13.0 <4.0.0`
+- Package: `angel3_cli` 10.3.0, executable `angel3`
+- Dart SDK: `>=3.14.0 <4.0.0`
 - Single package: no workspace, no Melos
 
 ## Commands
@@ -68,7 +68,7 @@ Registered in `bin/angel3.dart`. Each is an `args` `Command` in `lib/src/command
 ## Gotchas
 
 - **The CLI is coupled to the boilerplates repo.** It relies on the template folder names, the `starter_app` package name (`templatePackageName`; any other name skips the rename), the single-line `jwt_secret:` entries, and `master` as the download ref. Check the boilerplates repo before changing any of these, on either side.
-- **`MakerDependency` versions are hardcoded** in `make/*.dart`. Keep them on the same Angel3 major as the boilerplates templates (currently `^10.0.0`, with `angel3_serialize_generator: ^10.0.1`), and bump them on every Angel3 major release.
+- **`MakerDependency` versions are hardcoded** in `make/*.dart` and `service_generators/*.dart`. Keep them on the same Angel3 major as the boilerplates templates (currently 10), and bump them on every Angel3 major release.
 - The template cache lives in `~/.angel3/boilerplates` (`angelDir` in `util.dart`; `HOME`, then `USERPROFILE`). Older releases used `~/.angel`.
 - `install.dart`, `rename.dart` and `maker.dart` have large commented-out blocks waiting on [pubspec_parse#17](https://github.com/dart-lang/pubspec_parse/issues/17). Leave them unless you're asked to remove them.
 - `archived/` holds old logo files and isn't part of the package. `.pubignore` excludes only `.vscode`.

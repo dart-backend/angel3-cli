@@ -10,7 +10,7 @@ class RethinkServiceGenerator extends ServiceGenerator {
 
   @override
   List<MakerDependency> get dependencies => const [
-    MakerDependency('angel3_rethink', '^8.0.0'),
+    MakerDependency('angel3_rethinkdb', '^10.1.1'),
   ];
 
   bool get createsModel => false;
@@ -32,7 +32,7 @@ class RethinkServiceGenerator extends ServiceGenerator {
       Parameter(
         (b) => b
           ..name = 'r'
-          ..type = refer('Rethinkdb'),
+          ..type = refer('RethinkDb'),
       ),
     ]);
   }
@@ -41,7 +41,7 @@ class RethinkServiceGenerator extends ServiceGenerator {
   void applyToLibrary(LibraryBuilder library, String name, String lower) {
     library.directives.addAll(
       [
-        'package:angel3_rethink/angel3_rethink.dart',
+        'package:angel3_rethinkdb/angel3_rethinkdb.dart',
         'package:belatuk_rethinkdb/belatuk_rethinkdb.dart',
       ].map((str) => Directive.import(str)),
     );

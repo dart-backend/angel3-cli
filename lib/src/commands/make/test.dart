@@ -49,9 +49,9 @@ class TestCommand extends Command {
     }
 
     var deps = <MakerDependency>[
-      const MakerDependency('angel3_framework', '^10.0.0'),
-      const MakerDependency('angel3_test', '^10.0.0', dev: true),
-      const MakerDependency('test', '^1.31.0', dev: true),
+      const MakerDependency('angel3_framework', '^10.6.0'),
+      const MakerDependency('angel3_test', '^10.1.1', dev: true),
+      const MakerDependency('test', '^1.34.0', dev: true),
     ];
 
     var rc = ReCase(name!);

@@ -10,7 +10,7 @@ class FileServiceGenerator extends ServiceGenerator {
 
   @override
   List<MakerDependency> get dependencies => const [
-    MakerDependency('angel3_file_service', '^8.0.0'),
+    MakerDependency('angel3_file_service', '^10.1.0'),
   ];
 
   @override
