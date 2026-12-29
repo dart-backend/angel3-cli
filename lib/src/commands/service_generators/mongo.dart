@@ -10,7 +10,7 @@ class MongoServiceGenerator extends ServiceGenerator {
 
   @override
   List<MakerDependency> get dependencies => const [
-    MakerDependency('angel3_mongo', '^8.0.0'),
+    MakerDependency('angel3_mongo', '^10.1.0'),
   ];
 
   bool get createsModel => false;

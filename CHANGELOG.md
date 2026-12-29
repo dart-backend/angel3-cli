@@ -1,5 +1,17 @@
 # Change Log
 
+## 10.3.0
+
+### New in 10.3.0
+
+* Requires Dart 3.14 or later, as the projects that `angel3 init` creates do
+* **Make:** `angel3 make` suggests the latest versions of the packages that the generated code needs
+
+### Fixes in 10.3.0
+
+* **Make:** The RethinkDB service that `angel3 make service` generates uses `angel3_rethinkdb`. It imported `angel3_rethink`, which is not on pub.dev
+* **Make:** The MongoDB and JSON file services suggest version 10 of their packages, which was version 8
+
 ## 10.2.0
 
 ### New in 10.2.0
